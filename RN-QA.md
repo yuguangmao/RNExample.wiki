@@ -12,7 +12,7 @@ iOS模拟器中按下Command⌘ + R
 #### 报错“The following commands produced analyzer issues: Analyze Modules/RCTRedBox.m” (1 command with analyzer issues)
 
 **解决办法**
-Try running react-native upgradeand then say yes to all subscribing messages. After that, try react-native run-ios again
+Try running `react-native upgrade `and then say yes to all subscribing messages. After that, try react-native run-ios again
 [参照] (http://stackoverflow.com/questions/38028137/react-native-awesomeproject-react-native-run-ios-build-failed)  
 
 ***
