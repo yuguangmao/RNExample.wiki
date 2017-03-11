@@ -38,7 +38,7 @@ src/projects/react-native-gifted-chat/example/ios/build/ModuleCache
 
 ***
 
-#### "node_modules/promise/lib/done.js:10       throw err;"
+#### "node_modules/promise/lib/done.js:10       throw err;" 这种错误之前应该有其他原因，编译hackernews时，就是
 `lsof -n -i4TCP:8081`
 
 `node 7601 arun 23u IPv6 0xc6b249599e5f1169 0t0 TCP *:sunproxyadmin (LISTEN)`
