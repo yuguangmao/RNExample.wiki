@@ -41,6 +41,9 @@ src/projects/react-native-gifted-chat/example/ios/build/ModuleCache
 #### "node_modules/promise/lib/done.js:10       throw err;" 这种错误之前应该有其他原因，编译hackernews时，就是  
 >1 工程ios文件夹下面出现两个工程，其中一个叫HackerNews.xcodeproj，对比githup上源代码，没有.估计误操作xcode，果断git checkout  
 >2 报错，不包括HN Reader的schema，晕，新建一个。  
+`xcodebuild: error: The project named "HN Reader" does not contain a scheme named "HN Reader". `
+.............  
+Print: Entry, ":CFBundleIdentifier", Does Not Exist //就是没有生成包，错误在前面
 >3 
 `lsof -n -i4TCP:8081`
 
