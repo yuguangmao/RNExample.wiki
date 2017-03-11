@@ -38,7 +38,10 @@ src/projects/react-native-gifted-chat/example/ios/build/ModuleCache
 
 ***
 
-#### "node_modules/promise/lib/done.js:10       throw err;" 这种错误之前应该有其他原因，编译hackernews时，就是
+#### "node_modules/promise/lib/done.js:10       throw err;" 这种错误之前应该有其他原因，编译hackernews时，就是  
+>1 工程ios文件夹下面出现两个工程，其中一个叫HackerNews.xcodeproj，对比githup上源代码，没有.估计误操作xcode，果断git checkout  
+>2 报错，不包括HN Reader的schema，晕，新建一个。  
+>3 
 `lsof -n -i4TCP:8081`
 
 `node 7601 arun 23u IPv6 0xc6b249599e5f1169 0t0 TCP *:sunproxyadmin (LISTEN)`
@@ -50,9 +53,3 @@ src/projects/react-native-gifted-chat/example/ios/build/ModuleCache
 `and ran the command react-native run-ios again and everything worked as expected (on node 6 as well).`  
 [参见] (http://stackoverflow.com/questions/36203184/fresh-react-native-ios-app-not-building)
 
-再编译出现提示，其余错误同
-`The following build commands failed:`
-        `CompileC /Users/yuyanq/Documents/小鲲门店/产品研发/src/projects/HackerNews-React-Native/ios/build/Build/Intermediates/RCTWebSocket.build/Debug-iphonesimulator/RCTWebSocket.build/Objects-normal/x86_64/RCTSRWebSocket.o RCTSRWebSocket.m normal x86_64 objectivepple.compilers.llvm.clang.1_0.compiler`
-`(1 failure)`
-[参见] (https://github.com/facebook/react-native/issues/8584#issuecomment-236366222)  
-[参见] (http://www.jianshu.com/p/27d4cea8162d)
