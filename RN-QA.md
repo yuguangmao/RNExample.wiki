@@ -73,3 +73,9 @@ Print: Entry, ":CFBundleIdentifier", Does Not Exist //就是没有生成包，�
 `and ran the command react-native run-ios again and everything worked as expected (on node 6 as well).`  
 [参见] (http://stackoverflow.com/questions/36203184/fresh-react-native-ios-app-not-building)
 
+
+***
+### F8：编译无错，运行时报错red box "native module cannot be null"  
+现象：出现stack信息错误，一闪就进入red box，只有 "native module cannot be null"  错误信息  
+这通常是没有正确加载ios的原声模块，尤其是pod配置管理，需要pod install，并xcode打开workspace，build没有问题再下一步
+[参照] (http://stackoverflow.com/questions/38698657/react-native-native-module-cannot-be-null)
