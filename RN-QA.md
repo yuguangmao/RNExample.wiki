@@ -8,6 +8,23 @@ iOS模拟器中按下Command⌘ + R
 
 
 ***
+**`RCTSRWebSocket.m:494:3: error: ignoring return value of function declared with warn_unused_result attribute ` **  
+这个报错在此文件中有两处，代码  
+`SecRandomCopyBytes(kSecRandomDefault, sizeof(uint32_t), (uint8_t *)mask_key);`  
+修改为  
+`(void)SecRandomCopyBytes(kSecRandomDefault, sizeof(uint32_t), (uint8_t *)mask_key);`
+  
+  
+
+
+`Use of undeclared identifier '_refreshControl'; did you mean 'refreshControl'?`  
+`@implementation RCTCustomScrollView`  
+`{`  
+  `__weak UIView *_dockedHeaderView;`  
+  `RCTRefreshControl *_refreshControl;  // 加入此行`  
+`}`  
+[参照] (http://reactnative.cn/post/2595)
+***
 
 #### 报错“The following commands produced analyzer issues: Analyze Modules/RCTRedBox.m” (1 command with analyzer issues)
 
