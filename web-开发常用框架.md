@@ -2,9 +2,9 @@
 [crc32](http://love-love-l.blog.163.com/blog/static/2107830420141119105026148)]
 CRC本身是“冗余校验码”的意思,CRC32则表示会产生一个32bit(8位十六进制数)的校验值
 
-** npm/art  **
+** [npm/art](https://www.npmjs.com/package/art)  **
 ART is a retained mode vector drawing API designed for multiple output modes.  
-[参照] (https://www.npmjs.com/package/art)
+
 **Babel  **
 是一个广泛使用的转码器，可以将ES6代码转为ES5代码，从而在现有环境执行。这意味你可以现在就用ES6编写程序，而不用担心现有环境是否支持
 [参照] (http://babeljs.io/docs/usage/cli/)
