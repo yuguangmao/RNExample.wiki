@@ -1,5 +1,7 @@
 ### 常用名词
-
+**weex**  
+阿里的跨平台移动开发工具Weex，类似RN  
+  [weex VS RN] (https://zhuanlan.zhihu.com/p/21677103)  
 **Node.js**  
   是一个Javascript运行环境(runtime)。实际上它是对Google V8引擎进行了封装。V8引 擎执行Javascript的速度非常快，性能非常好  
 **Parse Server**  
@@ -110,3 +112,7 @@ Print: Entry, ":CFBundleIdentifier", Does Not Exist //就是没有生成包，�
 这通常是没有正确加载ios的原声模块，尤其是pod配置管理，需要pod install，并xcode打开workspace，build没有问题再下一步
 [参照1] (http://stackoverflow.com/questions/38698657/react-native-native-module-cannot-be-null)
 [参照2] (http://stackoverflow.com/questions/38629608/native-module-cannot-be-null)
+
+***
+### webstorm e WebStorm React project
+
