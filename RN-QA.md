@@ -42,7 +42,23 @@ Try running `react-native upgrade `and then say yes to all subscribing messages.
 
 ***
 
-#### 移动项目到其他路径后，运行报错`error: PCH was compiled with module cache path  
+#### 移动项目到其他路径后，  
+##### 在node_modules里每个module的package.json里_args参数有原路径，如  
+`"_args": [`
+    `[`
+      `{`
+        `"raw": "art@https://registry.npmjs.org/art/-/art-0.10.1.tgz",`
+        `"scope": null,`
+        `"escapedName": "art",`
+        `"name": "art",`
+        `"rawSpec": "https://registry.npmjs.org/art/-/art-0.10.1.tgz",`
+        `"spec": "https://registry.npmjs.org/art/-/art-0.10.1.tgz",`
+        `"type": "remote"`
+      `},`
+      `"/Users/yuyanq/Documents/小鲲门店/产品研发/src/projects/f8app"`
+    `]`
+  `],`
+##### 运行报错`error: PCH was compiled with module cache path  
   'bitcoinhelper/bitcoinHelper/react-native-gifted-chat/example/ios/build/ModuleCache/3LLF5NOKFMOMR', but the path is currently 'src/projects/react-native-gifted-chat/example/ios/build/ModuleCache/3LLF5NOKFMOMR'`
 `1 error generated.`
 `** BUILD FAILED **`  
