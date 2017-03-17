@@ -1,4 +1,5 @@
-
+###  webstorm无法创建RN项目，提示“please specify create-react-app package”
+[参照](http://stackoverflow.com/questions/40800784/cant-create-webstorm-react-project)
 
 #### 长时间不调试，再次运行，则ios模拟器报错：Runtime is not ready for debugging
 
