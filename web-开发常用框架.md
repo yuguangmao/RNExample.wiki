@@ -1,5 +1,5 @@
 ### 常用名词
-**[crc32]** (http://love-love-l.blog.163.com/blog/static/2107830420141119105026148/)
+[crc32] (http://love-love-l.blog.163.com/blog/static/2107830420141119105026148/)
 CRC本身是“冗余校验码”的意思,CRC32则表示会产生一个32bit(8位十六进制数)的校验值
 
 ** npm/art  **
