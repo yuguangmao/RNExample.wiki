@@ -1,3 +1,10 @@
+### 新建一个项目，打包时，报错“Command `bundle` unrecognized”
+react-native bundle --entry-file index.android.js --bundle-output ./android/app/src/main/assets/index.android.jsbundle --platform android --assets-dest ./android/app/src/main/res/ --dev false
+
+原来安装react-native-cli有问题，
+需要安装全局版本
+npm uninstall -g react-native-cli
+npm install -g react-native-cli  
 
 ***
 
