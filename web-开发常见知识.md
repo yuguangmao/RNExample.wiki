@@ -35,6 +35,9 @@ session是在服务器端保持用户会话数据的一种方法，对应的cook
 ***
 
 ### 常用名词
+[flux] (http://www.ruanyifeng.com/blog/2016/01/flux.html)  
+简单说，Flux 是一种架构思想，专门解决软件的结构问题。它跟MVC 架构是同一类东西，但是更加简单和清晰。  
+
 [crc32](http://love-love-l.blog.163.com/blog/static/2107830420141119105026148)
 CRC本身是“冗余校验码”的意思,CRC32则表示会产生一个32bit(8位十六进制数)的校验值
 
