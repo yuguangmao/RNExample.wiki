@@ -1,3 +1,21 @@
+### proguard打包报错“Warning: Exception while processing task java.io.IOException: Please correct the above warnings first.”
+但看不到前面具体错误，后发现是log太长。用如下命令编译就能看到具体错误
+```
+./gradlew assembleRelease  > 1.txt
+```
+Warning: com.facebook.fbui.textlayoutbuilder.proxy.StaticLayoutProxy: can't find referenced method 'StaticLayout(java.lang.CharSequence,int,int,android.text.TextPaint,int,android.text.Layout$Alignment,android.text.TextDirectionHeuristic,float,float,boolean,android.text.TextUtils$TruncateAt,int,int)' in library class android.text.StaticLayout
+
+加入proguard搞定
+```js
+-keep class android.text {* ;}
+-dontwarn android.text.*
+```
+
+
+
+### 打包后闪退
+
+
 ### 新建一个项目，打包时，报错“Command `bundle` unrecognized”
 react-native bundle --entry-file index.android.js --bundle-output ./android/app/src/main/assets/index.android.jsbundle --platform android --assets-dest ./android/app/src/main/res/ --dev false
 
