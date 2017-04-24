@@ -1,3 +1,9 @@
+### 千万不要new number
+```js 
+let d = new Number("");//d={}
+let d = Number("");    //d=0
+```
+
 ### proguard打包报错“Warning: Exception while processing task java.io.IOException: Please correct the above warnings first.”
 但看不到前面具体错误，后发现是log太长。用如下命令编译就能看到具体错误
 ```
