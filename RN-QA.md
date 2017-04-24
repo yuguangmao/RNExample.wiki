@@ -1,4 +1,7 @@
-### 千万不要new number
+### 千万不要用字符串new number
+* 用new就变成了对象
+* new Number("")居然用isNan判断为false
+代码如下:  
 ```js 
 let d = 21;
 global.LOG("getConversationInfo test start",isNaN(d),typeof d);
