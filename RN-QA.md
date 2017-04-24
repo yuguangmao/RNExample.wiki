@@ -1,5 +1,22 @@
 ### 千万不要new number
 ```js 
+let d = 21;
+global.LOG("getConversationInfo test start",isNaN(d),typeof d);
+                d = Number("");
+                global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
+                d = Number(null);
+                global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
+                d = Number("1");
+                global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
+                d = new Number("");
+                global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
+                d = new Number("");
+                global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
+                d = new Number(null);
+                global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
+                d = new Number("20");
+                global.LOG("getConversationInfo one=",d,isNaN(d),typeof d,d == 20);
+                global.LOG("getConversationInfo test end");
 let d = new Number("");//d={}
 let d = Number("");    //d=0
 ```
