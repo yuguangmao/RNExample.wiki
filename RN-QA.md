@@ -2,23 +2,31 @@
 ```js 
 let d = 21;
 global.LOG("getConversationInfo test start",isNaN(d),typeof d);
-                d = Number("");
-                global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
-                d = Number(null);
-                global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
-                d = Number("1");
-                global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
-                d = new Number("");
-                global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
-                d = new Number("");
-                global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
-                d = new Number(null);
-                global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
-                d = new Number("20");
-                global.LOG("getConversationInfo one=",d,isNaN(d),typeof d,d == 20);
-                global.LOG("getConversationInfo test end");
-let d = new Number("");//d={}
-let d = Number("");    //d=0
+d = Number("");
+global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
+d = Number(null);
+global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
+d = Number("1");
+global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
+d = new Number("");
+global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
+d = new Number("");
+global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
+d = new Number(null);
+global.LOG("getConversationInfo one=",d,isNaN(d),typeof d);
+d = new Number("20");
+global.LOG("getConversationInfo one=",d,isNaN(d),typeof d,d == 20);
+```
+输出结果
+```
+getConversationInfo test start', false, 'number'
+getConversationInfo one=', 0, false, 'number'
+getConversationInfo one=', 0, false, 'number'
+getConversationInfo one=', 1, false, 'number'
+getConversationInfo one=', {}, false, 'object'
+getConversationInfo one=', {}, false, 'object'
+getConversationInfo one=', {}, false, 'object'
+getConversationInfo one=', {}, false, 'object', true
 ```
 
 ### proguard打包报错“Warning: Exception while processing task java.io.IOException: Please correct the above warnings first.”
