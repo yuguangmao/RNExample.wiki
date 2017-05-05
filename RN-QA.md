@@ -1,3 +1,9 @@
+### setState 是异步的，有时候刚 set，get还是旧的值
+this.setState({ myVal: 'newVal'}, function() {
+    // do something with new state
+});
+
+
 ### 千万不要用字符串new number
 * 用new就变成了对象
 * new Number("")居然用isNan判断为false，因为Number对象一定为
