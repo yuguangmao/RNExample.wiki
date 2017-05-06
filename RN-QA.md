@@ -1,4 +1,13 @@
+### 理解null
+```js
+let a = null;
+        let b = {};
+        b.id = "bbb";
+        global.LOG(a, b, b.name);//null, { id: 'bbb' }, undefined
+        global.LOG(a, b, a.name);//报错error：null is not an object (evaluating 'a.name')
+```
 ### 对象 clone
+
 ```js
 let a = {id: "aaa"};
         let b = {...a};//clone，适用基本元素
