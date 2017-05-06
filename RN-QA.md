@@ -1,18 +1,17 @@
 ### 对象 clone
-~js
+```js
 let a = {id: "aaa"};
         let b = {...a};//clone，适用基本元素
         let c = a;
         b.id = "bbb";
         global.LOG(a, b, c);
         c.id = "ccc";
-        global.LOG(a, b, c);
-~
+        global.LOG(a, b, c);``
 打印结果
-~
+
 { id: 'aaa' }, { id: 'bbb' }, { id: 'aaa' }  
 { id: 'ccc' }, { id: 'bbb' }, { id: 'ccc' }
-~
+```
 ### String 与 Date转换
 string ---> Date   
 Date.parse()函数:Date.parse()函数对日期格式有要求:详细参考 Date.parse函数   
