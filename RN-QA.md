@@ -1,3 +1,32 @@
+### 对象 clone
+~js
+let a = {id: "aaa"};
+        let b = {...a};//clone，适用基本元素
+        let c = a;
+        b.id = "bbb";
+        global.LOG(a, b, c);
+        c.id = "ccc";
+        global.LOG(a, b, c);
+~
+打印结果
+~
+{ id: 'aaa' }, { id: 'bbb' }, { id: 'aaa' }  
+{ id: 'ccc' }, { id: 'bbb' }, { id: 'ccc' }
+~
+### String 与 Date转换
+string ---> Date   
+Date.parse()函数:Date.parse()函数对日期格式有要求:详细参考 Date.parse函数   
+参数形式有以下5种： 
+复制代码 代码如下:
+
+`view plainnew Date("month dd,yyyy hh:mm:ss"); `
+`new Date("month dd,yyyy"); `
+`new Date(yyyy,mth,dd,hh,mm,ss); `
+`new Date(yyyy,mth,dd); `
+`new Date(ms); `
+日期的构造还可以支持 new Date("yyyy/MM/dd");
+
+
 ### setState 是异步的，有时候刚 set，get还是旧的值
 this.setState({ myVal: 'newVal'}, function() {
     // do something with new state
