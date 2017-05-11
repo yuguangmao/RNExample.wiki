@@ -1,3 +1,62 @@
+### action没有dispatch
+#### 忘了bindActionCreators，又同名
+```js
+import IMAction ...
+export default connect((state, props) => {
+    
+}, dispatch => ({
+    //IMAction: bindActionCreators(MessageAction, dispatch)
+}), null, {
+    withRef: true
+})(TimerEnhance(Chat));
+```
+
+#### timer在unmount后会释放，导致定时函数不执行
+```js
+   componentWillUnmount() {
+        this._isMounted = false;
+
+        const {IMAction, session, messages} = this.props;
+        global.LOG("Chat componentDidMount", session.Id);
+        this.setTimeout(() => {
+              IMAction.setReadMessages({sessionId:session.Id});
+        }, 100);//timer在unmount后会释放，导致定时函数不执行
+    }
+```
+### render 返回FSL的问题
+```js
+   renderUnread(session) {
+        if (Number(session.unreadNum) > 0) {
+            return
+            (
+                <View style={[styles.section,{justifyContent:'center',marginRight:16}]}>
+                    <Text style={[styles.unreadNum]}>{session.unreadNum}</Text>
+                </View>
+            )
+        } else {
+            return null;
+        }
+    }
+```  
+居然显示空白。。。。
+正确的是
+```js
+   renderUnread(session) {
+        if (Number(session.unreadNum) > 0) {
+            return (// 这里。。。
+                <View style={[styles.section,{justifyContent:'center',marginRight:16}]}>
+                    <Text style={[styles.unreadNum]}>{session.unreadNum}</Text>
+                </View>
+            )
+        } else {
+            return null;
+        }
+    }
+```  
+### 动态语言特别要注意拼写，因为
+传入 a.session 实际a的field为sessions，a.session为undefined，但不会异常，isEmpty判断也与空数组类似。
+很浪费时间
+
 ### 理解null
 ```js
 let a = null;
