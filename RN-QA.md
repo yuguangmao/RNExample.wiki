@@ -1,3 +1,19 @@
+### 从tab点击进入某个页面，该页面突然无响应，空白
+```js
+ switch (this.props.tab) {
+                case TabId.TAB_CAMPAIGN://错误
+                    return (
+                        <ActionList router={ router }   setPlugin={setPlugin}/>// 不应该写成一行
+                    );
+                case TabId.TAB_CHAT:   //正确
+                    return (
+                        <ConversationPage
+                            router={ router }
+                            setPlugin={setPlugin}
+                        />
+                    );
+```
+
 ### action没有dispatch
 #### 忘了bindActionCreators，又同名
 ```js
