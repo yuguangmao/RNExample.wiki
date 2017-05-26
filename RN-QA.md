@@ -1,3 +1,13 @@
+### 更新android的support 
+```
+compile "com.android.support:appcompat-v7:25.3.1"  //从23升到25
+```
+gradle sync编译报错：
+Error:(3) Error retrieving parent for item: No resource found that matches the given name 'android:TextAppearance.Material.Widget.Button.Borderless.Colored'.
+
+解决办法：把compileSdkVersion 从23改成25
+
+
 ### 从tab点击进入某个页面，该页面突然无响应，空白
 ```js
  switch (this.props.tab) {
